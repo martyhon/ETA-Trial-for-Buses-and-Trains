@@ -98,6 +98,44 @@ const ev=str=>vm.runInContext(str,context);
   pending.forEach(resolve=>resolve({ok:false}));
   await old;
   assert.ok(view.children.every(p=>p.textContent.includes('Live ETA')));
+  const tramElement=ev('tramEl');
+  Element.prototype.setAttribute=function(k,v){this.attrs[k]=v};
+  for(const west of [false,true]){
+    context.setTramDirection(west);
+    for(let i=0;i<6;i++){
+      tramElement('route').value=String(i);
+      context.renderTramRoute();
+      for(const name of ['map','schedule','stop']){
+        assert.doesNotMatch(tramElement(name).innerHTML,/undefined|NaN/);
+      }
+      const codes=ev('tramCodes(tramRoutes['+i+'],'+west+')');
+      assert.ok(codes.length>10 && codes.every(c=>ev('!!tramNames["'+c+'"]')));
+    }
+  }
+  assert.match(ev('tramTimetable(tramRoutes[2],true)'),/19:30/);
+  assert.match(ev('tramTimetable(tramRoutes[1],false)'),/00:00 \(\+1\)/);
+  tramElement('route').value='0';
+  context.renderTramRoute();
+  const tramStop=tramElement('stop'), result=tramElement('result');
+  tramStop.value='76W';
+  const tramData={success:true,data:{direction:'westbound',current_station:'76W',etas:[{destination:'Kennedy Town',arriving_in:0},{destination:'Test',arriving_in:-1}]}};
+  assert.equal(context.parseTramEtas(tramData,'76W','eastbound').length,0);
+  assert.equal(context.parseTramEtas(tramData,'74W','westbound').length,0);
+  context.fetch=async url=>({ok:url.endsWith('/76W/westbound'),json:async()=>tramData});
+  await context.fetchTramEta();
+  assert.match(result.innerHTML,/Arriving/);
+  assert.doesNotMatch(result.innerHTML,/Test/);
+  let resolveTram;
+  context.fetch=()=>new Promise(resolve=>resolveTram=resolve);
+  const pendingTram=context.fetchTramEta();
+  tramStop.value='74W';
+  context.fetch=async()=>{throw Error('offline')};
+  await context.fetchTramEta();
+  resolveTram({ok:true,json:async()=>tramData});
+  await pendingTram;
+  assert.match(result.textContent,/unavailable for 74W/);
+  assert.match(tramElement('schedule').innerHTML,/07:00/);
+  console.log('PASS: 12 tram directions, stops, schedules, live ETA, stale response and offline fallback');
   context.setTimeout=fn=>setTimeout(fn,5);
   context.fetch=(_,opts)=>new Promise((resolve,reject)=>opts.signal.addEventListener('abort',()=>reject(Error('timeout'))));
   await ev('fetchFerryEta()');

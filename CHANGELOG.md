@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased · Tram update
+
+- Added direction-specific maps, boarding stops and first/last departures for all six tram routes.
+- Check arrivals for a selected stop, with terminal schedules available if requests fail or return no estimates.
+- Added a direct Tram link and updated the app cache to v8.
+
 ## [1.0.0](https://github.com/martyhon/ETA-Trial-for-Buses-and-Trains/releases/tag/v1.0.0) · 13 December 2026
 
 ### Added

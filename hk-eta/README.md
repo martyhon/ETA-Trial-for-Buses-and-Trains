@@ -8,7 +8,7 @@ A static web app for live estimated arrival times on Hong Kong public transport.
 - **Buses**: KMB / LWB, Citybus, NLB, and MTR Bus. Search a route, pick a stop, then read the ETA.
 - **Green minibuses** from the Transport Department feed, including region-specific route codes, service variations, stops and official stop-by-stop ETAs.
 - **Light Rail** live arrivals by route or stop search.
-- **Tram**: Hong Kong Tramways stop list. There is no public live ETA, so this tab is a guide only.
+- **Tram**: Six tram routes in both directions with [official maps](https://www.hktramways.com/en/interactive-map) and [first and last departures](https://www.hktramways.com/en/schedules-fares). Stop arrivals use the [independently documented endpoint](https://github.com/ByteLandTechnology/hktramways-openapi) on demand. Availability and browser access can vary. Stop codes reference the operator maps and [stop list](https://zh.wikipedia.org/wiki/香港電車車站列表).
 - **Ferries**: Hong Kong & Kowloon Ferry (HKKF) live vessel ETA and timetable; Sun Ferry and Fortune Ferry / Water Taxi documented live underway-vessel ETA feeds. All three operators have bundled departure timetables for missing ETAs. Star Ferry shows frequency tables. See REVIEW-MINIBUS-FERRY.md for schedule dates and limitations. Operator browser access/CORS and service availability may vary.
 - **Stops**: search a KMB / LWB stop by name and see every route due there.
 - **Favorites** stored in `localStorage` on this browser.

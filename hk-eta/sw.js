@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hk-eta-v7';
+const CACHE_NAME = 'hk-eta-v8';
 const SHELL_ASSETS = [
   './',
   './index.html',
