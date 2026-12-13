@@ -609,43 +609,35 @@
     <div id="section-ferry" class="section">
       <div class="mb-4">
         <h2 class="font-semibold text-2xl tracking-tight">Ferry Services</h2>
-        <p class="text-sm text-slate-600">Live arrivals: HKKF, Sun Ferry and Fortune Ferry (operator open data). HKKF also provides scheduled timetables. Live vessel ETAs are not necessarily the next departure.</p>
+        <p class="text-sm text-slate-600">Live ETAs show vessel arrivals. When unavailable, each direction shows scheduled departures in Hong Kong time.</p>
       </div>
 
       <div class="bg-white border rounded-3xl p-4 mb-4">
-        <div class="mb-2 font-semibold text-sm">HKKF ROUTES <span class="text-xs font-normal text-slate-500">(tap for live ETA + timetable)</span></div>
+        <div class="mb-2 font-semibold text-sm">HKKF ROUTES <span class="text-xs font-normal text-slate-500">(tap for arrivals or departures)</span></div>
         <div id="ferry-routes-list" class="flex flex-wrap gap-2"></div>
       </div>
 
       <!-- Additional operators: official route-code ETA APIs. -->
       <div id="sun-ferry-panel" class="bg-white border rounded-3xl p-4 mb-4">
         <div class="font-semibold text-sm mb-1">Sun Ferry (新渡輪) · vessel ETA</div>
-        <div class="text-[11px] text-slate-500 mb-2">Operator API · shows ETA for an underway sailing where available; not a departure timetable.</div>
+        <div class="text-[11px] text-slate-500 mb-2">Live arrivals or scheduled departures</div>
         <div id="sun-ferry-routes" class="flex flex-wrap gap-2"></div>
       </div>
       <div id="fortune-ferry-panel" class="bg-white border rounded-3xl p-4 mb-4">
         <div class="font-semibold text-sm mb-1">Fortune Ferry (富裕小輪) &amp; Water Taxi · vessel ETA</div>
-        <div class="text-[11px] text-slate-500 mb-2">Operator API · actual availability varies by route and service hours.</div>
+        <div class="text-[11px] text-slate-500 mb-2">Live arrivals or scheduled departures</div>
         <div id="fortune-ferry-routes" class="flex flex-wrap gap-2"></div>
       </div>
 
       <!-- Star Ferry (iconic, limited public real-time ETA) -->
       <div class="bg-white border rounded-3xl p-4 mb-4">
         <div class="font-semibold text-sm mb-2">Star Ferry <span class="text-xs font-normal text-slate-500">(no public live ETA API)</span></div>
-        <div class="text-xs mb-2">Central ↔ Tsim Sha Tsui · Wan Chai ↔ Tsim Sha Tsui</div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-          <div class="p-2 rounded-xl bg-slate-50 border">
-            <div class="font-medium mb-1">Central ↔ TST</div>
-            <div class="text-slate-600">Weekday day: ~every 6–12 min</div>
-            <div class="text-slate-600">Evenings / weekends: ~8–20 min</div>
-          </div>
-          <div class="p-2 rounded-xl bg-slate-50 border">
-            <div class="font-medium mb-1">Wan Chai ↔ TST</div>
-            <div class="text-slate-600">Typical: ~every 8–20 min</div>
-            <div class="text-slate-600">Check pier boards for last sailing</div>
-          </div>
-        </div>
-        <div class="mt-2 text-[10px] text-slate-500">Static guide only — confirm on <a class="underline text-sky-600" href="https://www.starferry.com.hk" target="_blank" rel="noopener">starferry.com.hk</a> or station displays.</div>
+        <p class="text-xs mb-2">Scheduled frequency · HKT · 13 Dec 2026</p><details class="text-xs border-t py-2"><summary class="font-semibold cursor-pointer">Central → TST</summary><div class="mt-2 font-semibold">Mon–Fri except holidays</div><div class="flex justify-between py-1"><span>6:30am – 7:25am</span><span>10 or 12 min</span></div><div class="flex justify-between py-1"><span>7:25am – 9:55am</span><span>6 min</span></div><div class="flex justify-between py-1"><span>9:55am – 8:40pm</span><span>6 or 8 min</span></div><div class="flex justify-between py-1"><span>8:40pm – 11:30pm</span><span>10 or 12 min</span></div><div class="mt-2 font-semibold">Weekend and public holidays</div><div class="flex justify-between py-1"><span>6:30am – 7:25am</span><span>10 or 12 min</span></div><div class="flex justify-between py-1"><span>7:25am – 10:40pm</span><span>6 or 8 min</span></div><div class="flex justify-between py-1"><span>10:40pm – 11:30pm</span><span>10 or 12 min</span></div></details>
+<details class="text-xs border-t py-2"><summary class="font-semibold cursor-pointer">TST → Central</summary><div class="mt-2 font-semibold">Mon–Fri except holidays</div><div class="flex justify-between py-1"><span>6:30am – 7:15am</span><span>10 or 12 min</span></div><div class="flex justify-between py-1"><span>7:15am – 9:45am</span><span>6 min</span></div><div class="flex justify-between py-1"><span>9:45am – 8:30pm</span><span>6 or 8 min</span></div><div class="flex justify-between py-1"><span>8:30pm – 11:30pm</span><span>10 or 12 min</span></div><div class="mt-2 font-semibold">Weekend and public holidays</div><div class="flex justify-between py-1"><span>6:30am – 7:15am</span><span>10 or 12 min</span></div><div class="flex justify-between py-1"><span>7:15am – 10:30pm</span><span>6 or 8 min</span></div><div class="flex justify-between py-1"><span>10:30pm – 11:30pm</span><span>10 or 12 min</span></div></details>
+<details class="text-xs border-t py-2"><summary class="font-semibold cursor-pointer">Wan Chai → TST</summary><div class="mt-2 font-semibold">Mon–Sat except holidays</div><div class="flex justify-between py-1"><span>7:30am – 7:52am</span><span>11 min</span></div><div class="flex justify-between py-1"><span>7:52am – 9:12am</span><span>8 min</span></div><div class="flex justify-between py-1"><span>9:12am – 4:48pm</span><span>12 min</span></div><div class="flex justify-between py-1"><span>4:48pm – 6:24pm</span><span>8 min</span></div><div class="flex justify-between py-1"><span>6:24pm – 8:00pm</span><span>12 min</span></div><div class="flex justify-between py-1"><span>8:00pm – 10:20pm</span><span>10-14 min</span></div><div class="flex justify-between py-1"><span>10:20pm – 11:00pm</span><span>20 min</span></div><div class="mt-2 font-semibold">Sunday and public holidays</div><div class="flex justify-between py-1"><span>7:40am – 1:00pm</span><span>20 min</span></div><div class="flex justify-between py-1"><span>1:00pm – 7:00pm</span><span>12 min</span></div><div class="flex justify-between py-1"><span>7:00pm – 10:20pm</span><span>10-14 min</span></div><div class="flex justify-between py-1"><span>10:20pm – 11:00pm</span><span>20 min</span></div></details>
+<details class="text-xs border-t py-2"><summary class="font-semibold cursor-pointer">TST → Wan Chai</summary><div class="mt-2 font-semibold">Mon–Sat except holidays</div><div class="flex justify-between py-1"><span>7:20am – 7:30am</span><span>10 min</span></div><div class="flex justify-between py-1"><span>7:30am – 7:41am</span><span>11 min</span></div><div class="flex justify-between py-1"><span>7:41am – 9:00am</span><span>8 min</span></div><div class="flex justify-between py-1"><span>9:00am – 4:36pm</span><span>12 min</span></div><div class="flex justify-between py-1"><span>4:36pm – 6:12pm</span><span>8 min</span></div><div class="flex justify-between py-1"><span>6:12pm – 7:36pm</span><span>12 min</span></div><div class="flex justify-between py-1"><span>7:36pm – 10:30pm</span><span>10-14 min</span></div><div class="flex justify-between py-1"><span>10:30pm – 10:50pm</span><span>20 min</span></div><div class="mt-2 font-semibold">Sunday and public holidays</div><div class="flex justify-between py-1"><span>7:30am – 12:50pm</span><span>20 min</span></div><div class="flex justify-between py-1"><span>12:50pm – 7:00pm</span><span>12 min</span></div><div class="flex justify-between py-1"><span>7:00pm – 10:30pm</span><span>10-14 min</span></div><div class="flex justify-between py-1"><span>10:30pm – 10:50pm</span><span>20 min</span></div></details>
+
+<div class="mt-2 text-[10px] text-slate-500">Static guide only — confirm on <a class="underline text-sky-600" href="https://www.starferry.com.hk" target="_blank" rel="noopener">starferry.com.hk</a> or station displays.</div>
       </div>
 
       <div id="ferry-eta-container" class="bg-white border rounded-3xl p-4 hidden">
@@ -660,7 +652,7 @@
           </button>
         </div>
         <div class="mt-2 text-[10px] text-slate-500">
-          Live ETA + timetable from HKKF open data (hkkfeta.com). Timetable always available when live ETA is empty.
+          Refresh to check for live arrivals. Scheduled times may change during disruptions.
         </div>
       </div>
     </div>
@@ -998,6 +990,7 @@
 
       document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
       document.getElementById(`tab-${tab}`).classList.add('active');
+
       currentTab = tab;
 
       if (tab === 'favorites') {
@@ -1016,6 +1009,7 @@
       }
       if (tab === 'ferry') {
         renderAdditionalFerryRoutes();
+        if (selectedFerryRoute) fetchFerryEta();
         if (document.getElementById('ferry-routes-list').children.length === 0) {
           loadFerryRoutes();
         }
@@ -1083,6 +1077,7 @@
 
     function formatEta(etaStr) {
       // etaStr is like "2026-06-22T14:33:00+08:00" or already minutes
+      if (etaStr === 0) return 'Arriving';
       if (!etaStr) return '—';
       if (typeof etaStr === 'number') {
         if (etaStr <= 0) return 'Arriving';
@@ -1996,7 +1991,8 @@
             card.innerHTML = `<div class="font-extrabold text-lg leading-none">${routeNo}</div><div class="text-xs text-slate-500">NLB Lantau</div>`;
             card.onclick = () => loadBusStops(routeNo, route);
             list.appendChild(card);
-          });          return;
+          });
+          return;
         }
         list.innerHTML = `<div class="col-span-full px-3 py-6 text-red-500 text-sm">Failed to load route list.</div>`;
       }
@@ -2995,7 +2991,8 @@
 
     async function renderLrtRoutes() {
       const container = document.getElementById('lrt-routes-list');
-      if (!container) return;      container.innerHTML = '<span class="text-xs text-slate-400">Loading routes...</span>';
+      if (!container) return;
+      container.innerHTML = '<span class="text-xs text-slate-400">Loading routes...</span>';
       const data = await loadLrtData();
       container.innerHTML = '';
       const routeCodes = Object.keys(data.routes).sort((a,b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
@@ -3983,102 +3980,292 @@
       fetchFerryEta();
     }
 
-    async function fetchOtherFerryEta() {
-      const route = selectedFerryRoute;
-      const cfg = OTHER_FERRY_CONFIG[route.operator];
-      const list = document.getElementById('ferry-eta-list');
-      list.textContent = 'Loading live vessel ETA...';
-      const results = await Promise.all(route.codes.map(async code => {
-        const url = cfg.base + encodeURIComponent(code);
-        try {
-          const res = await fetch(url, { cache: 'no-store' });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          const data = await res.json();
-          if (!Array.isArray(data.data)) throw new Error('Unexpected ETA response structure');          return { code, url, entries: data.data, generated: data.generated_timestamp, error: '' };
-        } catch (err) {
-          return { code, url, entries: [], error: String(err) };
-        }
-      }));
-      if (selectedFerryRoute !== route) return;
-      list.replaceChildren();
-      const note = document.createElement('p');
-      note.className = 'text-[11px] text-slate-500 mb-3';
-      note.textContent = 'Arrival estimates for ferries already sailing. Empty results do not mean that the route is suspended or that there are no future departures.';
-      list.appendChild(note);
-      for (const response of results) {
-        const section = document.createElement('div');
-        section.className = 'border rounded-2xl bg-white p-3 mb-3';
-        const heading = document.createElement('div');
-        heading.className = 'font-semibold text-sm mb-1';
-        heading.textContent = `Direction code: ${response.code}`;
-        section.appendChild(heading);
-        if (response.error) {
-          const message = document.createElement('p');
-          message.className = 'text-xs text-red-600';
-          message.textContent = 'Live ETA unavailable from this browser (network or cross-origin access).';
-          section.appendChild(message);
-        } else if (!response.entries.length) {
-          const message = document.createElement('p');
-          message.className = 'text-xs text-slate-500';
-          message.textContent = 'No currently underway vessel ETA was returned.';
-          section.appendChild(message);
-        } else {
-          response.entries.forEach(item => {
-            const block = document.createElement('div');
-            block.className = 'border-t py-2 text-xs flex items-center justify-between gap-3';
-            const routeName = document.createElement('div');
-            routeName.textContent = item.route_en || route.name;
-            const additional = document.createElement('div');
-            additional.className = 'text-[10px] text-slate-500';
-            additional.textContent = `Departure ${item.depart_time || '—'} · ${item.vesselcode || 'Vessel unspecified'}`;
-            routeName.appendChild(additional);
-            const val = document.createElement('div');
-            val.className = 'shrink-0 font-semibold text-emerald-700';
-            const raw = String(item.eta || '');
-            const validIso = /\d{4}-\d{2}-\d{2}T/.test(raw) && Number.isFinite(Date.parse(raw));
-            val.textContent = validIso ? formatEta(raw) : (raw ? `ETA ${raw} HKT` : 'ETA unavailable');
-            block.append(routeName, val);
-            section.appendChild(block);
-          });
-        }
-        const link = document.createElement('a');
-        link.className = 'inline-block text-xs text-blue-600 underline mt-1';
-        link.href = response.url;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        link.textContent = 'View official operator ETA response';
-        section.appendChild(link);
-        list.appendChild(section);
+    // TD service tables, 13 Dec 2026. Includes inter-island adjustments from 26 Oct.
+    const ferryTables = {
+  "NPHH": {
+    "Weekdays": "07:23 07:53 08:23 08:53 09:23 09:53 10:23 11:23 12:23 13:23 14:23 14:53 15:23 15:53 16:23 16:53 17:23 17:53 18:23 18:53 19:23",
+    "Weekend / PH": "08:23 08:53 09:23 09:53 10:23 10:53 11:23 11:53 12:23 12:53 13:23 13:53 14:23 14:53 15:23 15:53 16:23 16:53 17:23 17:53 18:23 18:53 19:23"
+  },
+  "HHNP": {
+    "Weekdays": "07:05 07:35 08:05 08:35 09:05 09:35 10:05 10:35 11:35 12:35 13:35 14:35 15:05 15:35 16:05 16:35 17:05 17:35 18:05 18:35 19:05 19:35",
+    "Weekend / PH": "08:05 08:35 09:05 09:35 10:05 10:35 11:05 11:35 12:05 12:35 13:05 13:35 14:05 14:35 15:05 15:35 16:05 16:35 17:05 17:35 18:05 18:35 19:05 19:35"
+  },
+  "NPKC": {
+    "Weekdays": "07:17 07:47 08:17 08:47 09:17 09:47 10:17 10:47 11:47 12:47 13:47 14:47 15:17 15:47 16:17 16:47 17:17 17:47 18:17 18:47 19:17",
+    "Weekend / PH": "08:17 08:47 09:17 09:47 10:17 10:47 11:17 11:47 12:17 12:47 13:17 13:47 14:17 14:47 15:17 15:47 16:17 16:47 17:17 17:47 18:17 18:47 19:17"
+  },
+  "KCNP": {
+    "Weekdays": "07:05 07:35 08:05 08:35 09:05 09:35 10:05 11:05 12:05 13:05 14:05 14:35 15:05 15:35 16:05 16:35 17:05 17:35 18:05 18:35 19:05 19:35",
+    "Weekend / PH": "08:05 08:35 09:05 09:35 10:05 10:35 11:05 11:35 12:05 12:35 13:05 13:35 14:05 14:35 15:05 15:35 16:05 16:35 17:05 17:35 18:05 18:35 19:05 19:35"
+  },
+  "NPKT": {
+    "Weekdays": "07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30",
+    "Saturday": "08:00 08:30 09:00 10:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00",
+    "Sun / PH": "09:00 10:00 11:00 12:00 13:00 14:00 15:00 16:00 17:00 18:00 19:00"
+  },
+  "KTNP": {
+    "Weekdays": "07:15 07:45 08:15 08:45 09:15 09:45 10:15 10:45 12:15 12:45 13:15 13:45 14:15 14:45 16:15 16:45 17:15 17:45 18:15 18:45 19:15 19:45",
+    "Saturday": "08:15 08:45 09:35 10:35 12:35 13:35 14:35 15:35 16:35 17:35 18:35 19:35",
+    "Sun / PH": "09:35 10:35 11:35 12:35 13:35 14:35 15:35 16:35 17:35 18:35 19:35"
+  },
+  "KTKTK": {
+    "Saturday": "09:15 10:15 12:15 13:15 14:15 15:15 16:15 17:15 18:15 19:15",
+    "Sun / PH": "09:15 10:15 11:15 12:15 13:15 14:15 15:15 16:15 17:15 18:15 19:15"
+  },
+  "KTKKT": {
+    "Saturday": "09:25 10:25 12:25 13:25 14:25 15:25 16:25 17:25 18:25 19:25",
+    "Sun / PH": "09:25 10:25 11:25 12:25 13:25 14:25 15:25 16:25 17:25 18:25 19:25"
+  },
+  "HHCL": {
+    "Mon–Sat": "07:30 08:10 08:50 09:30 10:10 10:50 11:30 12:50 13:30 14:20 15:00 16:20 17:00 17:40 18:20 19:00",
+    "Sun / PH": "08:10 08:50 09:30 10:10 10:50 11:30 12:50 13:30 14:20 15:00 15:40 16:20 17:00 17:40 18:20"
+  },
+  "CLHH": {
+    "Mon–Sat": "07:50 08:30 09:10 09:50 10:30 11:10 11:50 13:10 14:00 14:40 16:00 16:40 17:20 18:00 18:40 19:20",
+    "Sun / PH": "08:30 09:10 09:50 10:30 11:10 11:50 13:10 14:00 14:40 15:20 16:00 16:40 17:20 18:00"
+  },
+  "CECC": {
+    "Weekdays": "01:30 04:15 06:10 07:00 07:40 08:00 08:40 09:00 09:45 10:15 10:45 11:15 11:45 12:15 12:45 13:15 13:45 14:15 14:45 15:15 15:45 16:15 16:45 17:20 17:40 18:00 18:20 18:30 18:45 19:00 19:15 19:40 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 23:45 00:30⁺",
+    "Saturday": "01:30 04:15 06:10 07:00 07:40 08:00 08:40 09:00 09:45 10:15 10:45 11:15 11:45 12:15 12:45 13:15 13:45 14:15 14:45 15:15 15:45 16:15 16:45 17:20 17:40 18:00 18:20 18:45 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 23:45 00:30⁺",
+    "Sun / PH": "01:30 04:15 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 23:55 00:30⁺"
+  },
+  "CCCE": {
+    "Weekdays": "02:20 05:10 05:50 06:20 06:40 07:00 07:15 07:45 07:50 07:55 08:10 08:20 08:40 09:00 09:30 10:00 10:45 11:15 11:45 12:15 12:45 13:15 13:45 14:15 14:45 15:15 15:45 16:15 16:30 16:45 17:15 17:40 18:20 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 23:45",
+    "Saturday": "02:20 05:10 05:50 06:20 06:40 07:00 07:15 07:45 07:50 07:55 08:10 08:20 08:40 09:00 09:30 10:00 10:45 11:15 11:45 12:15 12:45 13:15 13:45 14:15 14:45 15:15 15:45 16:15 16:45 17:15 17:40 18:20 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30 23:45",
+    "Sun / PH": "02:20 05:10 06:00 06:30 07:00 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:00 21:30 22:00 22:30 23:00 23:30"
+  },
+  "CEMW": {
+    "Mon–Sat": "03:00 06:10 07:00 07:40 08:30 09:00 09:50 10:30 11:10 11:50 12:30 13:10 13:50 14:30 15:10 15:50 16:30 17:20 17:40 18:00 18:30 19:00 19:30 20:00 20:40 21:20 22:00 22:45 23:30 00:30⁺",
+    "Sun / PH": "03:00 07:00 08:00 08:30 09:00 09:40 10:20 11:00 12:00 13:00 13:40 14:20 15:00 15:40 16:20 17:00 17:40 18:20 19:00 19:40 20:20 21:00 21:40 22:20 23:00 23:40 00:30⁺"
+  },
+  "MWCE": {
+    "Mon–Sat": "03:40 05:55 06:20 06:50 07:15 07:45 08:05 08:30 09:00 09:30 10:00 10:40 11:30 12:10 12:50 13:30 14:10 14:50 15:30 16:10 16:50 17:30 18:10 18:40 19:40 20:30 21:30 22:40 23:30",
+    "Sun / PH": "03:40 06:20 07:05 08:00 08:40 09:20 10:00 10:40 11:20 12:00 12:40 13:20 14:00 14:40 15:20 16:00 16:40 17:20 18:00 18:40 19:20 20:00 20:40 21:20 22:00 22:50 23:30"
+  },
+  "3outbound": {
+    "Mon–Sat": "03:00 07:10 07:40 08:00 08:30 09:15 10:00 10:45 11:30 12:15 13:10 13:45 14:30 15:15 16:10 16:45 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:15 22:00 22:45 23:30 00:30⁺",
+    "Sun / PH": "03:00 07:00 07:50 08:40 09:30 10:20 11:05 12:00 12:45 13:40 14:30 15:20 16:10 17:00 17:50 18:40 19:30 20:20 21:15 22:00 22:50 23:40 00:30⁺"
+  },
+  "3inbound": {
+    "Mon–Sat": "03:40 05:30 06:15 07:00 07:25 07:45 08:20 08:35 09:15 10:00 10:45 11:30 12:15 13:00 13:45 14:30 15:15 16:00 16:55 17:25 18:15 18:50 19:45 20:30 21:15 22:05 22:45 23:30",
+    "Sun / PH": "03:40 05:30 06:30 07:00 07:50 08:40 09:30 10:20 11:10 11:50 12:50 13:30 14:30 15:20 16:10 17:00 17:50 18:40 19:30 20:20 21:15 22:00 22:50 23:35"
+  },
+  "4outbound": {
+    "Mon–Sat": "09:45 11:15 12:45 14:15 15:45 18:30 20:00 21:45 01:00⁺",
+    "Sun / PH": "07:30 09:10 10:50 12:30 14:10 15:50 17:30 19:10 20:50 22:30 00:10⁺"
+  },
+  "4inbound": {
+    "Mon–Sat": "07:05 09:45 11:15 12:45 14:15 15:45 18:40 20:10 21:55",
+    "Sun / PH": "06:10 07:40 09:20 11:00 12:40 14:20 16:00 17:40 19:20 21:00 22:40"
+  },
+  "2outbound": {
+    "Saturday": "02:30 06:30 07:00 07:30 07:50 08:10 08:30 08:50 09:10 09:30 10:10 11:00 12:00 13:00 13:45 14:30 15:15 15:50 16:30 17:20 17:40 18:00 18:20 18:40 19:00 19:30 20:00 20:30 21:00 21:30 22:30 23:30 00:30⁺",
+    "Weekdays": "06:30 07:00 07:30 07:50 08:10 08:30 08:50 09:10 09:30 10:10 11:00 12:00 13:00 13:45 14:30 15:15 15:50 16:30 17:20 17:40 18:00 18:20 18:40 19:00 19:30 20:00 20:30 21:00 21:30 22:30 23:30 00:30⁺",
+    "Sun / PH": "02:30 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:00 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:30 22:30 23:30 00:30⁺"
+  },
+  "2inbound": {
+    "Mon–Sat": "05:30 06:20 06:40 07:00 07:20 07:40 08:00 08:20 08:40 09:00 09:20 09:40 10:30 11:20 12:00 13:00 13:45 14:30 15:15 16:00 16:30 17:15 17:50 18:10 18:30 18:50 19:20 20:00 20:30 21:30 22:30 23:30",
+    "Sun / PH": "05:30 06:40 07:30 08:00 08:30 09:00 09:30 10:00 10:30 11:00 11:30 12:00 12:30 13:00 13:30 14:00 14:30 15:30 16:00 16:30 17:00 17:30 18:00 18:30 19:00 19:30 20:00 20:30 21:30 22:30 23:30"
+  },
+  "1outbound": {
+    "Mon–Sat": "07:20 08:35 10:20 11:50 13:50 15:20 16:50 18:45 20:20 21:50 23:30",
+    "Sun / PH": "07:20 08:35 10:20 11:50 12:50? 13:50 14:35? 15:20 16:05? 16:50 17:35? 18:45 19:20? 20:20 21:50 23:30"
+  },
+  "1inbound": {
+    "Mon–Sat": "06:40 08:00 09:35 11:05 12:40 14:35 16:05 17:35 19:35 21:05 22:40",
+    "Sun / PH": "06:40 08:00 09:35 11:05 12:40 13:50? 14:35 15:20? 16:05 16:50? 17:35 18:35? 19:35 20:20? 21:05 22:40"
+  },
+  "TMTC": {
+    "Weekdays": "07:00 08:00 09:00 11:00 12:45 15:15 17:30",
+    "Weekend / PH": "07:00 08:00 09:00 09:15 11:00 12:45 15:15 17:30"
+  },
+  "TCTM": {
+    "Weekdays": "07:30 10:10 12:10 14:40 16:40 18:40 19:40",
+    "Weekend / PH": "07:30 10:10 12:10 14:40 16:40 18:40 19:40"
+  },
+  "TMSLW": {
+    "Weekdays": "08:00 09:00 11:00 12:45 15:15 17:30",
+    "Weekend / PH": "08:00 09:00 09:15 11:00 12:45 15:15 17:30"
+  },
+  "TMTO": {
+    "Weekdays": "08:00 09:00 11:00 12:45 15:15 17:30",
+    "Weekend / PH": "08:00 09:00 09:15 11:00 12:45 15:15 17:30"
+  },
+  "TCSLW": {
+    "Weekdays": "08:30 09:30 11:30 13:15 15:45 18:00",
+    "Weekend / PH": "08:30 09:30 10:00 11:30 12:00 13:15 15:45 16:00 18:00"
+  },
+  "TCTO": {
+    "Weekdays": "08:30 09:30 11:30 13:15 15:45 18:00",
+    "Weekend / PH": "08:30 09:30 10:00 11:30 12:00 13:15 15:45 16:00 18:00"
+  },
+  "SLWTO": {
+    "Weekdays": "08:45 09:45 11:45 13:30 16:00 18:15",
+    "Weekend / PH": "08:45 09:45 10:18 11:45 12:18 13:30 16:00 16:18 18:15"
+  },
+  "TOSLW": {
+    "Weekdays": "09:30 11:30 14:00 16:00 18:00 19:00",
+    "Weekend / PH": "09:30 11:00 11:30 14:00 15:00 16:00 17:00 18:00 19:00"
+  },
+  "TOTC": {
+    "Weekdays": "09:30 11:30 14:00 16:00 18:00 19:00",
+    "Weekend / PH": "09:30 11:00 11:30 14:00 15:00 16:00 17:00 18:00 19:00"
+  },
+  "TOTM": {
+    "Weekdays": "09:30 11:30 14:00 16:00 18:00 19:00",
+    "Weekend / PH": "09:30 11:30 14:00 16:00 18:00 19:00"
+  },
+  "SLWTC": {
+    "Weekdays": "09:55 11:55 14:25 16:25 18:25 19:25",
+    "Weekend / PH": "09:55 11:35 11:55 14:25 15:35 16:25 17:35 18:25 19:25"
+  },
+  "SLWTM": {
+    "Weekdays": "09:55 11:55 14:25 16:25 18:25 19:25",
+    "Weekend / PH": "09:55 11:55 14:25 16:25 18:25 19:25"
+  },
+  "IIPECMUW": {
+    "Daily": "05:40 07:30 09:45 11:55 13:35 15:40 17:55 19:50 21:50 23:45"
+  },
+  "IIMUWPEC": {
+    "Mon–Sat": "06:30 07:05 09:20 11:35 13:15 15:20 17:35 19:25 21:35 23:20",
+    "Sun / PH": "06:30 07:10 09:25 11:30 13:10 15:25 17:35 19:25 21:35 23:20"
+  },
+  "IIMUWCMW": {
+    "Mon–Sat": "07:55 10:10 14:00 16:00 20:10",
+    "Sun / PH": "07:55 10:10 14:05 16:05 20:10"
+  },
+  "IICMWMUW": {
+    "Daily": "06:52 09:05 11:10 15:00 17:05 23:05"
+  },
+  "IICMWCHC": {
+    "Daily": "08:20 10:30 14:15 16:15 20:30"
+  },
+  "IICHCCMW": {
+    "Daily": "06:35 08:45 10:50 14:45 16:50 22:50"
+  },
+  "IICHCMUW": {
+    "Daily": "06:00 06:35 08:45 10:50 12:45 14:45 16:50 18:45 21:00 22:50"
+  },
+  "IIMUWCHC": {
+    "Weekdays": "06:00 07:55 10:10 12:15 14:00 16:00 17:20 18:20 20:10 22:20",
+    "Saturday": "06:00 07:55 10:10 12:15 14:00 16:00 18:20 20:10 22:20",
+    "Sun / PH": "06:00 07:55 10:10 12:15 14:05 16:05 18:20 20:10 22:20"
+  },
+  "WATERTAXI": {
+    "TST East → West Kowloon": "10:40* 11:20 12:10* 13:25 14:05* 14:55 15:35* 16:25 17:05* 17:55",
+    "West Kowloon → TST East": "10:55* 11:35 12:25* 13:40 14:20* 15:10 15:50* 16:40 17:20* 18:10",
+    "TST East → Wan Chai": "11:10* 11:50 12:40* 13:55 14:35* 15:25 16:05* 16:55 17:35* 18:25",
+    "Wan Chai → Central": "11:25* 12:05 12:55* 14:10 14:50* 15:40 16:20* 17:10 17:50* 18:40",
+    "Central → Wan Chai": "11:40* 12:20 13:10* 14:25 15:05* 15:55 16:35* 17:25 18:05* 18:55",
+    "Wan Chai → TST East": "11:55* 12:35 13:25* 14:40 15:20* 16:10 16:50* 17:40 18:20* 19:10"
+  }
+};
+    const hkkfPairs = [['Central Pier 4','Sok Kwu Wan'],['Central Pier 4','Yung Shue Wan'],
+      ['Central Pier 6','Peng Chau'],['Peng Chau','Hei Ling Chau']];
+    const tdFerryUrl = 'https://www.td.gov.hk/en/transport_in_hong_kong/public_transport/ferries/service_details/';
+    let ferryRevision = 0;
+
+    async function ferryRequest(url, method='json') {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 7000);
+      try {
+        const res = await fetch(url, {cache:'no-store', signal:controller.signal});
+        if (!res.ok) throw new Error('Ferry HTTP ' + res.status);
+        return await res[method]();
+      } finally {
+        clearTimeout(timer);
       }
     }
 
-    async function loadFerryRoutes() {
-      const container = document.getElementById('ferry-routes-list');
-      container.innerHTML = '<div class="text-xs text-slate-400">Loading ferry routes...</div>';
-      try {
-        const res = await fetch(`${HKKF_BASE}/route`);
-        if (!res.ok) throw new Error(`HKKF route HTTP ${res.status}`);
-        const json = await res.json();
-        ferryRoutesCache = Array.isArray(json.data) ? json.data : [];
-        container.innerHTML = '';
-        if (!ferryRoutesCache.length) {
-          container.innerHTML = '<div class="text-xs text-slate-400">No HKKF routes returned.</div>';
+    function ferryArrival(raw, now=Date.now()) {
+      if (typeof raw !== 'string') return null;
+      const s = raw.trim();
+      let time;
+      if (/^(?:[01]?\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/.test(s)) {
+        const date = new Date(now + 28800000).toISOString().slice(0,10);
+        time = Date.parse(date+'T'+s.padStart(s.length <= 5 ? 5 : 8,'0')+'+08:00');
+        if (time < now - 21*3600000) time += 86400000;
+      } else if (/^\d{4}-\d\d-\d\d[T ]\d\d:\d\d/.test(s)) {
+        time = Date.parse(s.replace(' ','T') + (/(Z|[+-]\d\d:?\d\d)$/i.test(s) ? '' : '+08:00'));
+      }
+      return time >= now - 59999 && time <= now + 3*3600000 ? time : null;
+    }
+
+    function scheduledDepartures(code, table=ferryTables[code], source='Transport Department · 13 Dec 2026') {
+      const taxi = code === 'WATERTAXI';
+      const rows = Object.entries(table || {}).map(([day,times]) =>
+        '<div class="mt-2"><strong>'+escapeHtml(day)+'</strong><div class="leading-relaxed tabular-nums">'+
+          escapeHtml(times).split(' ').join(' · ')+'</div></div>').join('');
+      return '<div class="text-xs text-slate-700 mt-2"><b class="text-blue-700">Scheduled departures · HKT</b>'+
+        (taxi ? ' · Daily loop' : '') + (rows || '<p>Check the official timetable below.</p>')+
+        '<div class="mt-2 text-slate-500">'+(taxi ? '* Premium ferry' :
+          'PH = public holiday. Use the PH row on holidays. ⁺ Next day · ? Subject to demand · {} Saturday only · * Special sailing')+
+        '<br>'+source+' · <a class="underline" target="_blank" rel="noopener" href="'+tdFerryUrl+'">Check service updates</a></div></div>';
+    }
+
+    async function fetchFerryEta() {
+      const route = selectedFerryRoute;
+      if (!route) return;
+      const rev = ++ferryRevision;
+      const current = () => rev === ferryRevision && selectedFerryRoute === route;
+      const list = document.getElementById('ferry-eta-list');
+      const cfg = OTHER_FERRY_CONFIG[route.operator];
+      const codes = cfg ? route.codes : ['outbound','inbound'];
+      const panels = codes.map(() => document.createElement('section'));
+      list.replaceChildren(...panels);
+      await Promise.all(codes.map(async (dir,i) => {
+        const panel = panels[i];
+        panel.className = 'border rounded-2xl bg-white p-3 mb-3';
+        const endpoints = cfg ? route.name.split(' ↔ ') : [route.origin_en,route.destination_en];
+        const label = (i ? endpoints.reverse() : endpoints).join(' → ');
+        const title = '<div class="font-semibold text-sm">'+escapeHtml(label)+'</div>';
+        panel.innerHTML = title+'<div class="text-xs">Checking live arrivals…</div>';
+        const key = cfg ? dir : route.route_id + dir;
+        const url = cfg ? cfg.base+encodeURIComponent(dir) : HKKF_BASE+'/eta/'+route.route_id+'/'+dir;
+        let arrivals = [];
+        try {
+          const {data} = await ferryRequest(url);
+          arrivals = (Array.isArray(data) ? data : [data]).filter(item => item &&
+            (cfg || ((!item.direction || item.direction === dir) && (!item.route_id || String(item.route_id) === String(route.route_id)))))
+            .map(item => ({time:ferryArrival(item.eta || item.ETA),name:item.route_en || '',vessel:item.vesselcode || ''}))
+            .filter(x => x.time !== null).sort((a,b) => a.time-b.time);
+        } catch { /* The bundled timetable works without an operator connection. */ }
+        if (!current()) return;
+        if (arrivals.length) {
+          panel.innerHTML = title+arrivals.map(({time,name,vessel}) => {
+            const clock = new Date(time + 28800000).toISOString().slice(11,16);
+            return '<div class="mt-2 bg-emerald-50 rounded-xl p-2 text-emerald-800 text-sm">'+
+              '<b>Live ETA · '+clock+' HKT · '+formatEta(new Date(time).toISOString())+'</b>'+
+              '<div class="text-xs">'+escapeHtml([name,vessel].filter(Boolean).join(' · '))+'</div></div>';
+          }).join('');
           return;
         }
-        ferryRoutesCache.forEach(r => {
-          const btn = document.createElement('button');
-          btn.className = 'px-3 py-1.5 border bg-white rounded-2xl text-sm hover:border-blue-300 text-left';
-          btn.innerHTML = `
-            <div class="font-medium">${r.route_name_en || ''}</div>
-            <div class="text-xs text-slate-500">${r.route_name_tc || ''}</div>
-            <div class="text-[10px] text-slate-400 mt-0.5">${r.origin_en || ''} ↔ ${r.destination_en || ''}</div>
-          `;
-          btn.onclick = () => loadFerryEtaForRoute(r);
-          container.appendChild(btn);
-        });
-      } catch (e) {
-        console.error(e);
-        container.innerHTML = '<div class="text-red-500 text-xs">Failed to load ferry routes.</div>';
+        panel.innerHTML = title+scheduledDepartures(key);
+        if (!cfg) {
+          try {
+            const csv = await ferryRequest(HKKF_BASE+'/time_table/'+route.route_id+'/'+dir,'text');
+            const tt = parseHkkfTimetableCsv(csv);
+            if (!current() || !tt.monSat.length || !tt.sunPh.length) return;
+            const times = rows => rows.map(s => s.time+(s.optional?'?':'')+(s.satOnly?'{}':'')+(s.special?'*':'')).join(' ');
+            panel.innerHTML = title+scheduledDepartures(key,{'Mon–Sat':times(tt.monSat),'Sun / PH':times(tt.sunPh)},'HKKF timetable');
+          } catch { /* Keep the TD schedule. */ }
+        }
+      }));
+    }
+
+    function loadFerryRoutes() {
+      const container = document.getElementById('ferry-routes-list');
+      container.replaceChildren();
+      ferryRoutesCache = hkkfPairs.map(([origin_en,destination_en],i) => ({
+        route_id:i+1, origin_en, destination_en, route_name_en:origin_en+' ↔ '+destination_en,
+        route_name_tc:['中環 ↔ 索罟灣','中環 ↔ 榕樹灣','中環 ↔ 坪洲','坪洲 ↔ 喜靈洲'][i]
+      }));
+      for (const route of ferryRoutesCache) {
+        const btn = document.createElement('button');
+        btn.className = 'px-3 py-1.5 border bg-white rounded-2xl text-sm hover:border-blue-300 text-left';
+        btn.textContent = route.route_name_en+' · '+route.route_name_tc;
+        btn.onclick = () => loadFerryEtaForRoute(route);
+        container.appendChild(btn);
       }
     }
 
@@ -4093,14 +4280,6 @@
         <div class="text-sm font-normal text-slate-500">${route.route_name_tc || ''}</div>
       `;
       await fetchFerryEta();
-    }
-
-    function ferryDirLabel(route, dir) {
-      const o = route.origin_en || 'Origin';
-      const d = route.destination_en || 'Destination';
-      // outbound = towards destination; inbound = towards origin (HKKF API spec)
-      if (dir === 'outbound') return `${o} → ${d}`;
-      return `${d} → ${o}`;
     }
 
     /** Parse HKKF time_table CSV → { monSat, sunPh } arrays of {time, optional, last, special} */
@@ -4135,7 +4314,7 @@
           t = t.slice(1);
         }
         const mm = t.match(/(\d{1,2}):(\d{2})/);
-        if (!mm) continue;
+        if (!mm || +mm[1]>23 || +mm[2]>59) continue;
         out.push({
           time: `${mm[1].padStart(2, '0')}:${mm[2]}`,
           raw,
@@ -4146,204 +4325,6 @@
         });
       }
       return out;
-    }
-
-    function isSundayOrLikelyPublicHoliday() {
-      // Best-effort without a full PH calendar: Sunday uses Sun/PH list
-      const weekday = new Intl.DateTimeFormat('en-US', {timeZone:'Asia/Hong_Kong',weekday:'short'}).format(new Date());
-      return weekday === 'Sun'; // Other HK public holidays are NOT determined here.
-    }
-
-    function pickScheduleForToday(tt) {
-      if (isSundayOrLikelyPublicHoliday() && tt.sunPh.length) {
-        return { list: tt.sunPh, label: 'Sunday / Public Holidays' };
-      }
-      if (tt.monSat.length) return { list: tt.monSat, label: 'Monday – Saturday' };
-      if (tt.sunPh.length) return { list: tt.sunPh, label: 'Sunday / Public Holidays' };
-      return { list: [], label: 'Timetable' };
-    }
-
-    function ferryTimeToMinutes(hhmm) {
-      const [h, m] = hhmm.split(':').map(Number);
-      return h * 60 + m;
-    }
-
-    function upcomingFromTimetable(list, count = 8) {
-      const now = new Date();
-      // Timetable is given in Hong Kong local time, not the visitor's timezone.
-      const hkt = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Hong_Kong',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(now);
-      const nowMin = Number(hkt.find(p => p.type==='hour').value)*60 + Number(hkt.find(p => p.type==='minute').value);
-      const withMin = list.map((s, i) => ({ ...s, min: ferryTimeToMinutes(s.time), idx: i }));
-
-      const sortKey = (min) => (min <= 4 * 60 ? min + 24 * 60 : min); // overnight 00–04 after evening
-
-      const upcoming = withMin.filter(s => {
-        if (s.min <= 4 * 60) return nowMin > 18 * 60 || nowMin <= s.min;
-        return s.min >= nowMin;
-      }).sort((a, b) => sortKey(a.min) - sortKey(b.min));
-
-      if (upcoming.length) return upcoming.slice(0, count);
-      // End of day — preview first sailings of the next cycle
-      return withMin.slice(0, count);
-    }
-
-    async function fetchFerryTimetable(routeId, dir) {
-      const res = await fetch(`${HKKF_BASE}/time_table/${routeId}/${dir}`);
-      if (!res.ok) throw new Error('timetable ' + res.status);
-      return parseHkkfTimetableCsv(await res.text());
-    }
-
-    function renderTimetableSection(route, dir, tt) {
-      const { list, label } = pickScheduleForToday(tt);
-      const upcoming = upcomingFromTimetable(list, 8);
-      const dirLabel = ferryDirLabel(route, dir);
-
-      let chips = '';
-      if (upcoming.length) {
-        chips = upcoming.map((s, i) => {
-          const badge = i === 0
-            ? 'bg-sky-100 text-sky-800 border-sky-200'
-            : 'bg-slate-50 text-slate-700 border-slate-200';
-          const notes = [
-            s.optional ? 'optional' : '',
-            s.last ? 'last' : '',
-            s.satOnly ? 'Sat only' : '',
-            s.special ? 'note' : ''
-          ].filter(Boolean).join(' · ');
-          return `<span class="inline-flex flex-col items-center px-2.5 py-1 rounded-xl border text-sm font-semibold ${badge}">
-            <span class="eta-time">${s.time}</span>
-            ${notes ? `<span class="text-[9px] font-normal opacity-70">${notes}</span>` : (i === 0 ? '<span class="text-[9px] font-normal opacity-70">next</span>' : '')}
-          </span>`;
-        }).join('');
-      } else {
-        chips = `<span class="text-xs text-slate-400">No sailings listed</span>`;
-      }
-
-      const full = list.map(s => {
-        let cls = 'text-slate-700';
-        if (s.optional) cls = 'text-amber-700';
-        if (s.satOnly) cls = 'text-violet-700';
-        if (s.last) cls = 'text-red-600 font-semibold';
-        return `<span class="${cls}">${s.time}${s.optional ? '@' : ''}${s.satOnly ? '{}' : ''}${s.last ? '^' : ''}</span>`;
-      }).join('<span class="text-slate-300 mx-0.5">·</span>');
-
-      const otherLabel = label === 'Monday – Saturday' ? 'Sunday / PH' : 'Mon–Sat';
-      const otherList = label === 'Monday – Saturday' ? tt.sunPh : tt.monSat;
-      const otherFull = otherList.map(s => s.time).join(' · ');
-
-      return `
-        <div class="border rounded-2xl p-3 bg-white">
-          <div class="flex items-center justify-between mb-2 gap-2">
-            <div>
-              <div class="text-[10px] font-semibold text-slate-500 uppercase tracking-wide">Timetable · ${dir}</div>
-              <div class="font-medium text-sm">${dirLabel}</div>
-            </div>
-            <span class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 shrink-0">${label}</span>
-          </div>
-          <div class="text-[11px] text-slate-500 mb-1.5">Next scheduled sailings</div>
-          <div class="flex flex-wrap gap-1.5 mb-3">${chips}</div>
-          <details class="text-xs">
-            <summary class="cursor-pointer text-slate-500 hover:text-slate-700">Full day · ${label} (${list.length})</summary>
-            <div class="mt-1.5 leading-relaxed">${full || '—'}</div>
-          </details>
-          ${otherList.length ? `
-          <details class="text-xs mt-1">
-            <summary class="cursor-pointer text-slate-500 hover:text-slate-700">${otherLabel} (${otherList.length})</summary>
-            <div class="mt-1.5 leading-relaxed text-slate-600">${otherFull || '—'}</div>
-          </details>` : ''}
-          <div class="text-[10px] text-slate-400 mt-2">@ optional · {} Sat only · ^ last sailing · * / # special · HKKF open data. On HK public holidays, manually select the Sunday/PH list if today is not Sunday.</div>
-        </div>
-      `;
-    }
-
-    async function fetchFerryEta() {
-      if (!selectedFerryRoute) return;
-      if (selectedFerryRoute.operator === 'sun' || selectedFerryRoute.operator === 'fortune') {
-        return fetchOtherFerryEta();
-      }
-      const list = document.getElementById('ferry-eta-list');
-      list.innerHTML = '<div class="text-xs text-slate-400"><i class="fa-solid fa-spinner fa-spin mr-1"></i> Loading live ETA + timetable...</div>';
-
-      const route = selectedFerryRoute;
-      const rid = route.route_id;
-      const dirs = ['outbound', 'inbound'];
-
-      try {
-        const etaPromises = dirs.map(async dir => {
-          try {
-            const res = await fetch(`${HKKF_BASE}/eta/${rid}/${dir}`);
-            const j = await res.json();
-            return (j.data || []).map(d => ({ ...d, direction: dir }));
-          } catch {
-            return [];
-          }
-        });
-        const ttPromises = dirs.map(async dir => {
-          try {
-            const tt = await fetchFerryTimetable(rid, dir);
-            return { dir, tt, ok: true };
-          } catch (e) {
-            console.warn('timetable', dir, e);
-            return { dir, tt: { monSat: [], sunPh: [] }, ok: false };
-          }
-        });
-
-        const [etaResults, ttResults] = await Promise.all([
-          Promise.all(etaPromises),
-          Promise.all(ttPromises)
-        ]);
-        const etas = etaResults.flat();
-
-        let html = '';
-
-        if (etas.length) {
-          html += `<div class="mb-3">
-            <div class="text-xs font-semibold text-emerald-700 mb-1.5 flex items-center gap-1.5">
-              <span class="status-dot bg-emerald-500"></span> LIVE ETA
-            </div>
-            <div class="space-y-1.5">`;
-          etas.forEach(item => {
-            const eta = item.ETA ? formatEta(item.ETA) : '—';
-            let abs = '';
-            try {
-              if (item.ETA) abs = new Date(item.ETA).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-            } catch {}
-            html += `
-              <div class="px-3 py-2 bg-emerald-50 border border-emerald-100 rounded-2xl text-sm flex justify-between items-center gap-2">
-                <div>
-                  <div class="font-medium">${ferryDirLabel(route, item.direction)}</div>
-                  <div class="text-[10px] text-slate-500">${item.direction}${item.session_time ? ' · session ' + item.session_time : ''}</div>
-                </div>
-                <div class="text-right shrink-0">
-                  <div class="eta-badge ${getEtaClass(eta)}">${eta}</div>
-                  ${abs ? `<div class="text-[10px] text-slate-500 mt-0.5">${abs}</div>` : ''}
-                </div>
-              </div>`;
-          });
-          html += `</div></div>`;
-        } else {
-          html += `<div class="mb-3 px-3 py-2 rounded-2xl bg-amber-50 border border-amber-100 text-xs text-amber-800">
-            <i class="fa-solid fa-info-circle mr-1"></i>
-            No live ETA right now (common overnight or between sailings). Showing scheduled timetable below.
-          </div>`;
-        }
-
-        html += `<div class="space-y-3">
-          <div class="text-xs font-semibold text-slate-600">SCHEDULED TIMETABLE</div>`;
-        for (const { dir, tt, ok } of ttResults) {
-          if (!ok && !tt.monSat.length && !tt.sunPh.length) {
-            html += `<div class="text-xs text-red-500">Could not load timetable (${dir}).</div>`;
-          } else {
-            html += renderTimetableSection(route, dir, tt);
-          }
-        }
-        html += `</div>`;
-
-        list.innerHTML = html;
-      } catch (e) {
-        console.error(e);
-        list.innerHTML = '<div class="text-red-500 text-xs">Failed to load ferry data. Try Refresh.</div>';
-      }
     }
 
     function clearFerrySelection() {
